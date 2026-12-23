@@ -52,6 +52,14 @@ Class-weighted CrossEntropyLoss was used to increase the contribution of underre
 
 *Dataset note:* The complete dataset is not included in this repository. Users should obtain it from the original source, review its licensing and usage conditions, and arrange the images into the expected training and validation directory structure before running the notebook.
 
+### Dataset Access
+
+The dataset used for this project is available through the following Google Drive link:
+
+**[Access Dataset – Google Drive](drive.google.com/drive/folders/1yYbL87rFAw-YTQYnAx5gYarHX1xzz_Rc?usp=sharing)**
+
+Note: The dataset is hosted externally due to its size and is not included in this GitHub repository. Access permissions and dataset usage conditions apply.
+
 ## Technology Stack
 
 | Area | Technologies |
